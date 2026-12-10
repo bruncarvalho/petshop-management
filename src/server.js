@@ -1,13 +1,12 @@
 import express from 'express';
 
-const app = express()
+const app = express();
 
 app.get('/health', (req, res) => {
-   res.status(200).json({mensagem: 'Ok'})
+   res.status(200).json({"Status": 'Ok'});
 })
 
-app.listen(3000, () => {
-   console.log('Servidor rodando na porta 3000')
+const PORT = process.env.PORT
+app.listen(PORT, () => {
+   console.log(`Servidor rodando em http://localhost:${PORT}`)
 });
-
-console.log('Fim do arquivo')
