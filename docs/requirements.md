@@ -1,15 +1,17 @@
 ## Problema ##
 Hoje os agendamentos são registrados em um caderno, o sistema permitirá que os agendamentos sejam feitos em um só lugar para que o dono tenha acesso de forma rápida quando precisar consultar, e não tenha problemas de conflitos em agendamentos.
+Outro problema recorrente são as faltas sem aviso (sem cancelamento).
 
 ## Usuário ##
 Será utilizado pelo dono e atendentes.
 
 ## Funcionalidades do MVP (Produto Mínimo Viável) ##
-- Cadastrar clientes.
+- Cadastrar clientes
 - Realizar os agendamentos
 - Consultar agendamentos
 - Reagendar agendamentos
 - Cancelar agendamentos
+- Registrar falta do cliente
 - Input com os questionários
     - Tutor:
         - Nome, endereço, telefone 1, telefone 2
@@ -19,29 +21,42 @@ Será utilizado pelo dono e atendentes.
 ## Regra de negócio ##
 - Duração por serviço:
     - Banho e tosa:
-        - Pequeno porte: 1 hora.
+        - Pequeno e médio porte: 1 hora.
         - Grande porte: 1 hora e 20 minutos.
     - Banho:
-        - Pequeno porte: 40 minutos.
+        - Pequeno e médio porte: 40 minutos.
         - Grande porte: 1 hora.
     - Tosa:
-        - Pequeno porte: 20 minutos.
+        - Pequeno e médio porte: 20 minutos.
         - Grande porte: 20 minutos.
 
 - Valor do serviço:
-    - Banho: R$ 60,00
-    - Tosa: R$ 60,00
-    - Banho e tosa: R$ 100,00
+    - Banho e tosa:
+        - Pequeno e médio porte: R$ 100,00.
+        - Grande porte: R$ 140,00.
+    - Banho:
+        - Pequeno e médio porte: R$ 60,00.
+        - Grande porte: R$ 100,00.
+    - Tosa:
+        - Pequeno e médio porte: R$ 60,00.
+        - Grande porte: R$ 100,00.
 
 - Horário de funcionamento:
     - Segunda a sexta: 09:00 às 12:00 | 13:30 às 17:00
     - Sábado: 09:00 às 12:00
     - Domingo: Fechado
+    - O horário previsto de término do serviço deverá
+      respeitar o horário de funcionamento, sem
+      ultrapassar o intervalo de almoço ou o encerramento
+      do expediente.
 
-- Um atendimento por vez
+- Um atendimento por vez, pois existem duas atendentes, um dono administrando e uma pessoa somente executando o serviço.
 
 - Regra de cancelamento:
     Prazo para cancelamento de até 24 horas, se houver cancelamento depois desse prazo, será cobrado o valor integral do serviço.
+
+- Regra de falta:
+    Caso o cliente tenha faltado sem cancelamento, ficará registrado a falta, o impossibilitando de agendar novamente sem quitar esse valor integral do serviço anterior.
 
 ## Fora do escopo (por enquanto) ##
 - Pagamento online.
