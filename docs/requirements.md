@@ -19,6 +19,13 @@ Será utilizado pelo dono e atendentes.
         - Nome, raça, porte, medicamentos, antiparasitário, alergias, produtos próprios, saúde, pele, comportamento.
 
 ## Regra de negócio ##
+- Ficha de saúde:
+    - Todas as perguntas deverão ser respondidas.
+    - Para cada resposta positiva, deverá ser obrigatório o preenchimento de uma observação correspondente.
+    - Cada pergunta poderá possuir apenas uma observação
+      por ficha de saúde.
+    - O histórico das fichas de saúde deverá ser preservado.
+
 - Duração por serviço:
     - Banho e tosa:
         - Pequeno e médio porte: 1 hora.
