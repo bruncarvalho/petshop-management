@@ -48,6 +48,10 @@ Será utilizado pelo dono e atendentes.
         - Pequeno e médio porte: R$ 60,00.
         - Grande porte: R$ 100,00.
 
+- Compatibilidade entre porte do animal e serviço:
+    - Animais de porte P ou M utilizam serviços da categoria PM.
+    - Animais de porte G utilizam serviços da categoria G.
+
 - Horário de funcionamento:
     - Segunda a sexta: 09:00 às 12:00 | 13:30 às 17:00
     - Sábado: 09:00 às 12:00
@@ -64,6 +68,11 @@ Será utilizado pelo dono e atendentes.
 
 - Regra de falta:
     Caso o cliente tenha faltado sem cancelamento, ficará registrado a falta, o impossibilitando de agendar novamente sem quitar esse valor integral do serviço anterior.
+
+## Decisões técnicas ##
+- Todas as perguntas da ficha de saúde devem ser respondidas.
+- Preservar o histórico das fichas de saúde do animal.
+- Essas decisões foram tomadas durante a modelagem e não representam exigências do proprietário.
 
 ## Fora do escopo (por enquanto) ##
 - Pagamento online.
