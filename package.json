@@ -1,6 +1,12 @@
 {
+  "name": "api-pontopet",
+  "version": "0.1.0",
+  "description": "API para gerenciar agendamentos de serviços em pet shops.",
   "dependencies": {
     "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=22.9.0"
   },
   "type": "module",
   "scripts": {
