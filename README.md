@@ -4,7 +4,7 @@ Sistema de gerenciamento de agendamentos para pet shops, desenvolvido a partir d
 
 ## Como rodar
 
-Você precisa do Git e do Node.js 24 ou superior com npm.
+Você precisa do Git e do Node.js 22.9.0 ou superior com npm.
 
 1. Clone o repositório e entre na pasta do projeto.
 
@@ -22,7 +22,13 @@ Você precisa do Git e do Node.js 24 ou superior com npm.
 
 3. Com o servidor em execução, abra [http://localhost:3000/health](http://localhost:3000/health) no navegador. Se a API estiver funcionando, você verá `{"status":"ok"}`.
 
-A porta padrão é `3000`. Para usar outra porta, copie `.env.example` para `.env` na raiz do projeto, altere `PORT` e reinicie o servidor. Use a nova porta na URL de verificação.
+A porta padrão é `3000`. Para usar outra porta, execute o comando abaixo na raiz do projeto se ainda não tiver um arquivo `.env`.
+
+```bash
+cp .env.example .env
+```
+
+Altere o valor de `PORT` no arquivo `.env` e reinicie o servidor. Use a nova porta na URL de verificação.
 
 Para encerrar o servidor, pressione `Ctrl+C` no terminal.
 
@@ -40,3 +46,6 @@ Centralizar o gerenciamento de agendamentos, substituindo os registros manuais e
 - Validação de disponibilidade de horários.
 - Registro de questionários.
 
+## Documentação
+
+- [Levantamento de requisitos e regras de negócio](./docs/requirements.md)
